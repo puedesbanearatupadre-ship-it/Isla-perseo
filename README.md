@@ -6,8 +6,10 @@ y Jose da el visto bueno final.
 
 ## Cómo jugar
 
-- **Forma rápida:** abre `Isla-Perseo-doble-clic.html` con doble clic. Es el
-  juego completo en un solo archivo, con todo incrustado.
+- **Forma rápida:** genera el archivo único y ábrelo con doble clic:
+  `node extraer-modelos.mjs` y después
+  `node build-single.mjs . Isla-Perseo-doble-clic.html`. Es el juego completo
+  en un solo archivo, con todo incrustado.
 - **Forma de desarrollo:** sirve la carpeta con un servidor local (en Windows,
   doble clic en `JUGAR.bat`, necesita Python) y abre `index.html`. No abras
   `index.html` con `file://`: el navegador bloquea los módulos y los modelos.
@@ -16,11 +18,14 @@ y Jose da el visto bueno final.
 
 - `index.html` — el juego (fuente principal).
 - `lib/` — Three.js y addons (postprocesado, GLTFLoader).
-- `models/` — modelos GLB (nena, nene, golem, dragón, demonio, hacha, árbol,
-  dragón mascota). Los `.glb` son binarios y no se suben por el conector de
-  GitHub: viven en la carpeta compartida de Drive «Isla Perseo», dentro de
-  `Isla-Perseo-fuente.zip`. Descárgalos de ahí para desarrollar con la fuente.
+- `modelos-b64/` — los 8 modelos GLB (nena, nene, golem, dragón, demonio,
+  hacha, árbol, dragón mascota) guardados como texto base64, porque los
+  `.glb` binarios no viajan por el conector de GitHub. Para restaurarlos en
+  `models/`: `node extraer-modelos.mjs`. Verificado: con los modelos
+  restaurados, `build-single.mjs` regenera el doble clic byte a byte.
+- `extraer-modelos.mjs` — restaura `models/*.glb` desde `modelos-b64/`.
 - `build-single.mjs` — genera `Isla-Perseo-doble-clic.html` desde la fuente.
+  El doble clic generado no se versiona (13 MB); se regenera en local.
 - `LEEME.txt` — notas de juego y controles.
 
 ## Estado
