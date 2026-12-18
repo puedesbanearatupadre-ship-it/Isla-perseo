@@ -1,0 +1,364 @@
+ISLA PERSEO — Aventuras de la Nena · Versión reparada con modelos GLB
+====================================================================
+
+CÓMO JUGAR (PC)
+---------------
+1. Descomprime la carpeta donde quieras.
+2. Doble clic en JUGAR.bat (necesita Python instalado).
+   Se abrirá el navegador en http://localhost:8765
+3. Deja la ventana negra abierta mientras juegas; ciérrala al terminar.
+
+IMPORTANTE: no abras index.html con doble clic (file://). Los navegadores
+bloquean los módulos y los modelos 3D por seguridad; por eso hace falta
+el servidor local del paso 2. Todo funciona SIN internet: Three.js y los
+modelos van dentro de la carpeta.
+
+CONTROLES
+---------
+WASD moverse · ratón cámara · Espacio saltar · clic izq/J espada ·
+clic der arco · E interactuar/montar · I inventario · M mapa ·
+H poción · R raíz luminosa (cueva) · Enter/Esc pausa
+
+TAMBIÉN TIENES LA VERSIÓN DE UN SOLO ARCHIVO
+--------------------------------------------
+«Isla-Perseo-doble-clic.html» (junto a este ZIP): todo el juego en un
+único HTML. Doble clic y a jugar, sin servidor ni Python.
+
+CORAZA Y BOTAS AJUSTADAS A MEDIDA (esta versión)
+------------------------------------------------
+- LA CORAZA YA NO ES UN BARRIL: medida sobre el avatar, la antigua
+  ocupaba 1,25 m de ancho y casi 1 m de alto (¡más que el torso!).
+  La nueva es fina y pegada al pecho: 0,89 m de ancho, hombreras
+  recogidas y el centro en el esternón, no en el cuello. Medida y
+  verificada igual en la Nena y en el Nene (los dos modelos tienen
+  prácticamente las mismas proporciones).
+- BOTAS HASTA EL PIE: antes terminaban a media espinillera con el
+  pie flotando en el aire. Ahora la caña llega hasta abajo y el pie
+  de la bota apoya donde apoya el pie del personaje, en los dos
+  avatares.
+- Revisión general de la sesión: misión de cristales aceptable en
+  el panel del Sabio, subida de nivel, dash, onda de choque, tala,
+  caza, golpe al dragón, panel de logros (L) e inventario (I),
+  todo probado sin errores.
+
+PERSONAJES, ESPADAZOS, MENÚS, FANFARRIA Y MAPA AMPLIADO (esta versión)
+----------------------------------------------------------------------
+- PERSONAJES CON MÁS NIVEL: los aldeanos (Sabio, Pipo, Nilo, Mira
+  y Vera) y los monstruos de la noche (esqueletos, zombis y
+  demonios) se han rehecho con el mismo acabado que tu avatar:
+  formas suaves y detalladas, cuello y uniones pulidas, y los
+  monstruos nocturnos ahora tienen OJOS QUE BRILLAN en la oscuridad
+  (el demonio además lleva su propia luz infernal).
+- ESPADAZOS FLUIDOS: el golpe ya no es un movimiento pobre y seco.
+  Ahora tiene anticipación (el brazo se echa atrás), latigazo de
+  muñeca al cortar, giro de torso, recuperación suave y una ESTELA
+  luminosa que sigue a la hoja en cada tajo (blanca; naranja si es
+  el giro cargado).
+- MENÚS FUTURISTAS: el inventario, la pausa, las misiones, la
+  tienda y el mapa grande estrenan estética moderna: cristal oscuro
+  con desenfoque, bordes de neón cian que brillan, títulos en
+  mayúsculas con resplandor y botones con luz al pasar el ratón.
+- MISIÓN DE LOS 8 CRISTALES ACLARADA: se entregan al SABIO ALDOR.
+  Su nueva misión «Los ocho cristales» lo dice en el texto, el
+  panel de la misión te guía al cristal más cercano (la baliza y el
+  minimapa apuntan a él) y al reunir los 8 te manda volver con él.
+  Recompensa: 150 de oro, 2 pociones y 100 de XP.
+- FANFARRIA EN CADA RECOGIDA: como la raíz luminosa. El equipo
+  nuevo se celebra con salto, destellos, fanfarria y un cartel con
+  el icono del objeto; los cristales también tienen su cartel, y la
+  carne y la madera suenan con la misma fanfarria y sus destellos.
+- MAPA AMPLIADO: al sureste, cruzando el mar, ha aparecido una
+  SEGUNDA ISLA completa, de momento VACÍA (solo terreno, playas y
+  colinas). Se llega volando con el grifo. Es el solar donde
+  construiremos lo próximo cuando quieras continuar la aventura.
+
+ICONOS, EQUIPO VISIBLE, GIRO, DRAGÓN Y CRISTALES (esta versión)
+---------------------------------------------------------------
+- ICONOS DEL MARCADOR: la moneda de oro y el tronco de madera ahora
+  son dibujos propios (ya no dependen de los emoticonos de Windows,
+  que en algunos PC salían como un cuadrado vacío).
+- EQUIPO QUE SE VE DE VERDAD: la ARMADURA y las BOTAS antes solo
+  cambiaban un color en el personaje antiguo y en el modelo 3D no
+  se notaba nada al equiparlas. Ahora son piezas propias: coraza
+  con hombreras (la de mithril, con gema y aletas) y botas completas
+  (las aladas, con aletines), visibles en los dos personajes.
+- GIRO CARGADO ARREGLADO: al mantener el clic izquierdo, mover el
+  ratón (lo normal al pelear) cancelaba el ataque al soltar y solo
+  se veía el cambio de color de la espada. Ya no: el giro se
+  ejecuta al soltar aunque hayas movido el ratón.
+- EL DRAGÓN YA RECIBE DAÑO: un fallo hacía que los espadazos no le
+  restaran vida (era inmortal). Corregido: cada golpe le baja la
+  vida como debe. Y su barra de jefe solo aparece junto a su cueva
+  (a 15 m o menos), no desde media isla.
+- LOS 8 CRISTALES, REPARTIDOS: ahora están en 8 sitios fijos por
+  toda la isla (este, oeste, norte, sur, la costa, el bosque...) y
+  uno dentro de la Cueva del Dragón, junto a Vermithrax. Antes
+  salían apelotonados en el centro y alguno podía no aparecer.
+- BOTÓN DE LOGROS: tecla L o el botón 🏆 junto a la mochila en el
+  marcador, para ver los logros sin pasar por el menú de pausa.
+
+INICIO RENOVADO, CÁMARA DE MONTURA Y TECLA ATASCADA (esta versión)
+------------------------------------------------------------------
+- CÍRCULO DEL HÉROE: el punto de aparición se ha despejado (la casa
+  que estaba encima del nacimiento se ha mudado al prado del este y
+  el claro sin árboles es mucho más amplio) y la plaza luce nueva:
+  una gran losa circular de piedra, un anillo de piedras con la runa
+  brillante de Perseo, un anillo de flores y un cartel de madera de
+  «ISLA PERSEO — ¡Bienvenido, héroe!» junto a donde apareces.
+- CÁMARA A CABALLO/GRIFO: se aleja bastante más que antes y sube un
+  poco el encuadre; además, al salir de detrás de un obstáculo
+  recupera la distancia enseguida (ya no se queda pegada un rato).
+- TECLA DE AVANCE ATASCADA, CORREGIDO: si en mitad de una pelea la
+  ventana perdía el foco (una notificación, un clic fuera, alt-tab),
+  el juego se perdía el «soltar tecla» y el personaje seguía
+  caminando solo. Ahora, al perder el foco se sueltan todas las
+  teclas al instante y el personaje se para.
+
+NADO, TALA, FAUNA SALVAJE Y MÁS DETALLE (esta versión)
+------------------------------------------------------
+- NADO FLUIDO: el avatar nada a crol de verdad — los brazos giran
+  en círculo, las piernas patalean, el cuerpo se tumba sobre el
+  agua y deja una estela de salpicaduras y espuma. También con el
+  modelo GLB (poses sobre los huesos). Y se nada más rápido.
+- ÁRBOLES TALABLES: golpea cualquier árbol o pino 3 veces con la
+  espada (el giro cargado también tala) y caerá soltando hojas y
+  astillas. Deja troncos de MADERA 🪵 (contador nuevo arriba) y un
+  tocón; a los 90 segundos el árbol rebrota y vuelve a crecer.
+  Logro nuevo: Leñador (tala 10).
+- ANIMALES SALVAJES: ciervos con cornamenta y jabalíes con colmillos
+  pastan y deambulan por la isla; si te acercas, huyen. Puedes
+  cazarlos con espada o arco: sueltan CARNE 🍖 que cura +18 al
+  recogerla. Logro nuevo: Cazador de fauna (caza 5).
+- ÍTEMS MÁS BONITOS: los objetos que sueltan los enemigos ahora
+  llevan un haz de luz de su color, un anillo en el suelo y su
+  icono flotando encima (se ven desde lejos). En el inventario,
+  las piezas raras y épicas lucen distintivo (◆ Raro / ★ Épico) y
+  brillo. La espada lleva una gema en el pomo según su calidad
+  (ámbar, plata o cian rúnica) y el escudo cambia de material
+  (roble, hierro o dorado del alba).
+- PARTÍCULAS: hojas y astillas al talar, estela al nadar, nube de
+  polvo al despegar con el grifo y chispas naranjas en la hoja
+  cuando el giro está cargado.
+- CORRECCIONES: las habilidades y los ataques ya no se disparan
+  con el juego en pausa, y si caes derrotado volando o a caballo
+  reapareces limpiamente en la plaza (el grifo te espera allí).
+
+NIVELES, HABILIDADES Y EL GRIFO VOLADOR (esta versión)
+-------------------------------------------------------
+- NIVELES Y XP: ganas experiencia al derrotar enemigos y gólems,
+  recoger raíces y completar misiones. Barra de XP y distintivo de
+  nivel en la esquina superior. Cada nivel: +12 de vida máxima,
+  +2 de ataque y curación parcial.
+- HABILIDADES (se desbloquean subiendo de nivel):
+  · Nv 2 — DASH (Mayús): impulso rápido con un instante de
+    invencibilidad; enfriamiento 3 s.
+  · Nv 3 — GIRO CARGADO: mantén el clic izquierdo (o la J, o el
+    botón de espada) 0,6 s hasta que la hoja brille naranja y
+    suelta: giro de 360° con daño x2,2 a todo lo que te rodee.
+  · Nv 4 — ONDA DE CHOQUE (Q): explosión que daña y empuja a los
+    enemigos cercanos (a los gólems les hace la mitad); 9 s.
+  En el móvil tienes botones nuevos: 💨 dash y 💥 onda.
+- EL GRIFO ALAS: el Sabio tiene una misión nueva, «El señor de los
+  cielos» (derrotar 4 demonios de noche). Al completarla, Alas te
+  acepta como jinete: está posado junto al castillo. Pulsa E para
+  volar: Espacio sube, C o Mayús baja, E aterriza. Volando puedes
+  salir de la isla y llegar a los islotes y al faro.
+- Todo se guarda en la partida: nivel, XP, el grifo desbloqueado
+  y dónde lo dejaste posado.
+
+GRÁFICOS, PAISAJE Y RENDIMIENTO (esta versión)
+----------------------------------------------
+- Calidad automática: el juego mide los FPS y, si tu equipo (PC o
+  móvil) no llega, baja solo la resolución, las sombras y el bloom
+  por pasos hasta que vaya fluido (avisa con un mensaje en pantalla).
+  En el móvil arranca ya en modo ligero.
+- El campo está mucho más vivo y detallado: hierba más densa y con
+  matices de color, praderas de flores con pétalos agrupadas en
+  manchas, guijarros por el suelo y la orilla, setas a la sombra de
+  los árboles, manzanas rojas en las copas, troncos caídos con musgo
+  y tocones.
+- El suelo tiene grandes manchas suaves de tono que dan variedad a
+  toda la isla (también se ven en el mapa).
+- Una bandada de pájaros sobrevuela la isla batiendo las alas.
+- En el mar hay islotes rocosos nuevos y uno lleva un FARO con su
+  luz encendida: búscalo desde la orilla.
+
+PERSONAJES REHECHOS: HUESOS Y TEXTURAS (esta versión)
+----------------------------------------------------
+TODOS los personajes tienen ahora esqueleto articulado (hombros,
+codos, caderas, rodillas y cuello) y materiales con textura
+procedural (tejido, cuero, piel, hueso, pelo y escamas con relieve):
+- Enemigos: el limo tiene burbujas dentro y brillo húmedo; el orco,
+  colmillos, ceja, hombreras con pinchos y garrote con púas; el
+  moblin, orejas largas, hocico con fosas, lanza con estandarte y
+  bolsa; el esqueleto, costillas, columna, mandíbula con dientes y
+  cuencas oscuras; el zombi va encorvado, con heridas y harapos; el
+  demonio, alas de hueso y membrana, cuernos dobles, cola y grietas
+  de lava en el pecho. Al andar DOBLAN rodillas y codos y al atacar
+  pliegan y extienden el brazo; la cabeza acompaña el movimiento.
+- El Caballero Caído también articula rodillas (con rodillera dorada)
+  y codos, y su capa ya es tejido de verdad.
+- Los 5 aldeanos tienen cara (ojos con brillo, cejas, nariz, boca),
+  pelo con textura y sus cosas: el Sabio, barba larga, sombrero con
+  estrellas, bastón con orbe y libro; Pipo, turbante con gema y saco
+  de monedas; Nilo, sombrero de paja, caña con sedal y red al hombro;
+  Mira, delantal, moño con flores y cesta con manzanas; Vera, capucha,
+  arco a la espalda y carcaj con flechas. Respiran, balancean los
+  brazos y te miran la cabeza cuando te acercas.
+- Vermithrax: piel de escamas con relieve, dos filas de colmillos,
+  lengua bífida, fosas nasales incandescentes, alas con membrana de
+  cuero veteada y garras triples.
+- Sombra (la montura) articula las patas con rodillas, tiene cuello
+  y cabeza con brida, crin, cola en dos tramos, manta, silla de cuero
+  y estribos. Chispa (la mascota) igual: patas articuladas, orejas
+  con interior rosa, pecho crema y cola con la punta blanca.
+- Los conejitos de colores también tienen orejas internas, nariz,
+  patitas y cola esponjosa.
+
+MISIONES SEGUIDAS Y MAPAS NUEVOS (esta versión)
+-----------------------------------------------
+- SEGUIMIENTO DE MISIONES: panel arriba a la izquierda con la misión
+  que sigues: objetivo, progreso, DISTANCIA en metros y una flecha que
+  gira según tu cámara. Con el botón ❯ cambias entre misiones activas.
+  En el mundo verás una BALIZA DORADA (columna de luz y anillo) sobre
+  el objetivo cuando esté lejos: síguela y llegas.
+- MINIMAPA NUEVO: ahora es un mapa LOCAL centrado en ti que se mueve
+  contigo, con el terreno detallado (playas, profundidad del agua,
+  colinas sombreadas), los caminos dibujados, un cono que muestra
+  hacia dónde mira tu cámara y el objetivo en rombo dorado.
+- MAPA GRANDE (M) MUCHO más detallado: relieve con curvas de nivel,
+  profundidad del mar, caminos (¡nuevo: el del lago!), retícula cada
+  20 m, leyenda, escala y tu objetivo marcado con «¡OBJETIVO!».
+- FALLO ENCONTRADO Y ARREGLADO: la flecha que marca hacia dónde mira
+  tu personaje en los mapas apuntaba AL REVÉS (180º). Ya coincide con
+  el avatar de verdad (comprobado punto por punto).
+- FALLO ARREGLADO: abrir «Misiones» en Pausa con una misión de la
+  historia aceptada podía fallar; y el Caballero Caído se retiraba
+  al amanecer/anochecer como un monstruo normal: ya no, guarda su
+  puesto siempre.
+
+EQUIPO EN SU SITIO Y PERSONAJES NUEVOS (esta versión)
+-----------------------------------------------------
+- El equipo ya se ANCLA A LOS HUESOS del modelo 3D: la espada va
+  agarrada en la mano derecha (se ve la empuñadura en el puño y la
+  hoja colgando), el escudo y los brazales en los antebrazos, los
+  cascos sobre la cabeza (reducidos a su talla) y la capa a la espalda.
+- El arco ya no flota: va cruzado a la espalda, pegado al cuerpo, y
+  al disparar pasa a la MANO izquierda mientras el personaje TENSA
+  la cuerda (brazo izquierdo extendido, codo derecho atrás y mano a
+  la mejilla) y suelta la flecha al final del gesto.
+- La cuerda del arco estaba girada 90° (se veía como una barra):
+  corregida, ahora une las dos puntas del arco.
+- El ataque alterna espadazo normal y de revés para que el combo
+  fluya y no sea siempre el mismo gesto.
+- PERSONAJES NUEVOS:
+  * Gólem de Magma (oeste, junto a las ruinas): el gólem 3D teñido
+    de basalto con grietas incandescentes, más grande y duro (120 PV).
+  * Gólem de Hielo (colinas del este): gólem 3D azul hielo (95 PV).
+  * El Caballero Caído: enemigo único y detallado que guarda el
+    camino del castillo (40,-22): armadura oscura con ribetes dorados,
+    yelmo con cuernos y penacho rojo, espadón, escudo torre con cruz
+    roja y capa. 130 PV: es un mini-jefe.
+
+ATAQUE Y CÁMARA CORREGIDOS (esta versión)
+-----------------------------------------
+- El avatar YA se mueve al atacar: el modelo GLB prepara el golpe,
+  gira el torso, corta con el brazo y embiste hacia adelante (antes
+  solo se movía la espada y su sombra: el cuerpo se quedaba en idle).
+- También hay poses nuevas por huesos: apuntar con el arco (brazo
+  extendido), salto/caída (piernas recogidas y brazos abiertos),
+  reacción al recibir daño y celebración con los brazos en alto.
+- Al correr, la zancada del clip sigue la velocidad real (los pies ya
+  no patinan) y el cuerpo se inclina hacia adelante.
+- CÁMARA/ARCO: el clic derecho y el arrastre compartían botón y al
+  girar la cámara se disparaba el arco. Ahora: clic derecho LIMPIO
+  (sin mover el ratón) = flecha; arrastrar con cualquier botón = solo
+  girar la cámara. Igual con la espada: clic izquierdo limpio ataca,
+  arrastrar solo gira.
+
+ESCENARIO MEJORADO (esta versión)
+---------------------------------
+- Texturas procedurales PBR generadas por el propio juego: hierba con
+  tierra, roca con grietas y relieve, corteza, piedra de sillería con
+  mortero, madera con veta, tejas y follaje hoja a hoja.
+- El terreno mezcla roca en las pendientes y manchas de hierba seca;
+  relieve (bump) en el suelo.
+- Copas de árboles, pinos y arbustos con silueta orgánica y textura de
+  hojas; troncos con corteza y mapa de normales.
+- Casas con cimentación de piedra, muros de sillería, chimenea y tejado
+  de tejas; castillo de sillería con tejados de pizarra y puerta de
+  madera; muelle de tablones con veta.
+- Agua con rizo fino y reflejo del cielo; nubes procedurales a la
+  deriva en el cielo.
+- Luz de entorno PBR (PMREM): la armadura, la roca y el metal reciben
+  reflejos suaves del cielo.
+
+QUÉ SE ARREGLÓ EN ESTA VERSIÓN
+------------------------------
+- Integrados los GLB animados de Nena, Nene y los 3 gólems (idle/walk)
+  sobre la versión COMPLETA del juego (con el Capítulo I: Cueva del
+  Velo, Llave Pétrea, Ruinas y Vermithrax). El ZIP que traías partía
+  de un prototipo antiguo y perdía todo ese contenido.
+- Los GLB miran hacia +X y el juego espera +Z: sin corregir el giro,
+  los personajes andaban de lado. Corregido (-90°).
+- La espada, el arco, el escudo, los cascos y los brazales equipados se
+  siguen viendo sobre el modelo GLB y la espada acompaña el tajo.
+- frustumCulled desactivado en las mallas con esqueleto: los modelos
+  ya no desaparecen al mover la cámara a ciertos ángulos.
+- Materiales del gólem clonados por unidad: el destello rojo al
+  golpear a un gólem ya no tiñe a los tres a la vez.
+- Si un GLB fallara al cargar, el juego usa el personaje procedural
+  de siempre en vez de romperse.
+- A caballo se usa la pose sentada procedural (el GLB no tiene pose
+  de montar); al desmontar vuelve el modelo GLB.
+- Three.js ahora va vendored en lib/: el juego ya no depende del CDN
+  ni de internet.
+
+MODELOS 3D NUEVOS DE PIXABAY (esta versión)
+-------------------------------------------
+- COMPAÑERO DRAGONCITO: Chispa deja el zorrito y ahora es un dragoncito
+  amarillo (Quaternius, CC0) que vuela a tu lado y sigue ayudando en combate.
+- VERMITHRAX EN 3D REAL: el dragón jefe es ahora un dragón rojo GLB
+  animado (vuela, ataca, recibe golpes y muere con sus animaciones).
+  Sigue escupiendo fuego y su barra solo se ve de cerca, como pediste.
+- DEMONIOS EN 3D REAL: los demonios nocturnos (y los que invoca
+  Vermithrax) usan un modelo GLB con animaciones de andar, morder,
+  recibir daño y morir.
+- HACHA DE BATALLA: arma nueva en la tienda de Pipo (260 oro,
+  ATK +11, la más potente). Modelo 3D real en la mano; al equiparla
+  la espada se guarda.
+- ÁRBOLES 3D: árboles GLB decorativos junto a la plaza, el castillo
+  y la isla nueva.
+- EL CASTILLO DE PIXABAY NO SE PUDO USAR: el archivo resultó ser una
+  miniatura escaneada de una sola torre (10 MB, sin forma de castillo
+  jugable); el castillo del juego sigue siendo el de siempre.
+
+ARREGLOS (gólem de magma, cueva y tala)
+----------------------------------------
+- CUEVA DEL VELO: la niebla de la cueva ya se restaura al salir (antes
+  quedaba fijada y el mundo se veía lavado); la raíz luminosa alumbra
+  de verdad (su luz era casi nula) y las raíces dan un resplandor
+  verdoso suave: la cueva sigue siendo oscura, pero ya no es un vacío.
+- GÓLEMS: al morir, su cadáver se retira y libera sus materiales
+  (antes quedaba en memoria para siempre, lastrando la partida).
+- TALAR: los árboles 3D nuevos (plaza, castillo, isla nueva) ahora
+  también se talan: 3 hachazos, caen, dejan tocón y madera, y
+  rebrotan a los 90 s, como los del bosque. También tienen colisión.
+- OPTIMIZACIÓN: el minimapa se redibuja 8 veces por segundo en vez
+  de en cada frame.
+
+VERSIÓN NYX (adoptada el 2026-10-24, probada por Ren)
+-----------------------------------------------------
+Colaboración de Nyx (asistente de Jose): terreno con microrrelieve
+más realista, colores de suelo menos chillones, niebla 55/260,
+sombras más nítidas cerca del jugador, bloom solo en brillos,
+viñeta más suave, normales en el suelo, mallas más densas, agua
+más profunda con más oleaje y reflejo, rocas y hierba menos
+brillantes, efecto de espadazo más suave y farol cálido del
+jugador (solo se nota de noche o en la cueva). Corrección de la
+pausa: Enter en el título ya no abre la pausa, y al entrar al
+mundo la pausa queda desactivada. Nuevo botón en el menú de
+pausa: ⚙️ Calidad (Auto/Alta/Media/Baja). No se pierde nada de
+lo anterior: cueva, gólems, tala de árboles 3D y guardado intactos.
+La versión anterior a Nyx quedó guardada como copia de seguridad
+en hidden_files/Isla-Perseo-antes-de-nyx-2026-10-24.html.
